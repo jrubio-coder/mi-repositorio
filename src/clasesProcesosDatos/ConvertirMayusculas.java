@@ -19,6 +19,7 @@ public class ConvertirMayusculas {
             System.out.println("*** [1] CONVERTIR A MAYUSCULAS   *****************");
             System.out.println("*** [2] VOLVER AL MENU PRINCIPAL *****************");
             System.out.println("**************************************************");
+            System.out.print("Su opcion: ");
             opcMenuMayu = Leer.datoInt();
             switch (opcMenuMayu) {
                 case 1:
